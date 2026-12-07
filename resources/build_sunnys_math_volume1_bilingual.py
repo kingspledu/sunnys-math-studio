@@ -12,7 +12,7 @@ HERE=Path(__file__).parent
 SOURCE=HERE/'build_sunnys_math_volume1.py'
 PREFIX=SOURCE.read_text(encoding='utf-8').split('styles=getSampleStyleSheet()',1)[0]
 PREFIX=re.sub(r'ROOT=Path\(r".*?"\)\s*\nOUT=.*?\nPDF=.*?\n','ROOT=Path.cwd()\nOUT=ROOT\nPDF=ROOT/"unused.pdf"\n',PREFIX,count=1)
-ns={};exec(compile(PREFIX,str(SOURCE),'exec'),ns);data=types.SimpleNamespace(**ns)
+ns={'__file__': str(SOURCE)};exec(compile(PREFIX,str(SOURCE),'exec'),ns);data=types.SimpleNamespace(**ns)
 
 # Reuse the stable vector math flowable without running the existing builders.
 LAYOUT=HERE/'build_sunnys_math_volume1_twocol.py'

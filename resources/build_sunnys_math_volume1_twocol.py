@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw, ImageFont
 _source_path=Path(__file__).with_name("build_sunnys_math_volume1.py")
 _prefix=_source_path.read_text(encoding="utf-8").split("styles=getSampleStyleSheet()",1)[0]
 _prefix=re.sub(r'ROOT=Path\(r".*?"\)\s*\nOUT=.*?\nPDF=.*?\n','ROOT=Path.cwd()\nOUT=ROOT/"output"/"pdf"\nPDF=OUT/"Sunnys_Learning_Math_Volume_1.pdf"\n',_prefix,count=1)
-_ns={}
+_ns={"__file__": str(_source_path)}
 exec(compile(_prefix,str(_source_path),"exec"),_ns)
 src=types.SimpleNamespace(**_ns)
 from reportlab.lib import colors

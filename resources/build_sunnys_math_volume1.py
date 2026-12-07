@@ -8,7 +8,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, PageBreak, 
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfbase import pdfmetrics
 
-ROOT=Path(r"G:\내 드라이브\유튜브 채널 제작소 파일공유\독서탐험대\_python\웹페이지 교재")
+ROOT=Path(__file__).resolve().parent
 OUT=ROOT/"output"/"pdf"; OUT.mkdir(parents=True,exist_ok=True)
 PDF=OUT/"Sunnys_Learning_Math_Volume_1.pdf"
 font="Helvetica"

@@ -1,0 +1,62 @@
+{
+  "basis": "Sunny’s Learning Math Volume 1, units 1–5",
+  "scope": "Workbook topics and suggested Khan Academy study links. Chapter numbers follow the workbook.",
+  "references": [
+    {"name": "NLCS Jeju Senior School", "url": "https://www.nlcsjeju.co.kr/academic-scholarship/senior-school/"},
+    {"name": "NLCS Jeju school publications", "url": "https://embed-rech-01.dialog.cm/nlcsjeju"},
+    {"name": "Khan Academy Grade 7 Math - Cambridge", "url": "https://www.khanacademy.org/math/grade-7-math-cambridge"}
+  ],
+  "units": [
+    {"title": "1. Types of Numbers", "lessons": [
+      {"title": "1.1 Classifying Numbers", "unit": "Cambridge Unit 1", "course": "cambridge"},
+      {"title": "1.2 Directed Numbers", "course": "integers"},
+      {"title": "1.3 Decimal Operations", "course": "decimals"},
+      {"title": "1.4 Indices and Roots", "unit": "Cambridge Unit 8", "course": "cambridge"},
+      {"title": "1.5 Order of Operations", "unit": "Cambridge Unit 7", "course": "cambridge"},
+      {"title": "1.6 Fractions", "unit": "Cambridge Unit 4", "course": "cambridge"}
+    ]},
+    {"title": "2. Factors and Multiples", "lessons": [
+      {"title": "2.1 Factors and Multiples", "unit": "Cambridge Unit 8", "course": "cambridge"},
+      {"title": "2.2 Prime Factorisation", "course": "foundations"},
+      {"title": "2.3 Highest Common Factor", "unit": "Cambridge Unit 8", "course": "cambridge"},
+      {"title": "2.4 Lowest Common Multiple", "unit": "Cambridge Unit 8", "course": "cambridge"},
+      {"title": "2.5 HCF in Context", "unit": "Cambridge Unit 8", "course": "cambridge"},
+      {"title": "2.6 LCM in Context", "unit": "Cambridge Unit 8", "course": "cambridge"}
+    ]},
+    {"title": "3. Introduction to Algebra", "lessons": [
+      {"title": "3.1 Terms, Coefficients and Like Terms", "course": "expressions"},
+      {"title": "3.2 Simplifying Expressions", "course": "expressions"},
+      {"title": "3.3 Expanding a Single Bracket", "course": "expressions"},
+      {"title": "3.4 Factorising a Single Bracket", "unit": "Cambridge Unit 11", "course": "cambridge"},
+      {"title": "3.5 Substitution", "unit": "Cambridge Unit 11", "course": "cambridge"},
+      {"title": "3.6 Forming Expressions", "course": "expressions"}
+    ]},
+    {"title": "4. Linear Equations and Formulae", "lessons": [
+      {"title": "4.1 Mathematical Statements", "course": "equations"},
+      {"title": "4.2 One-Step Equations", "course": "equations"},
+      {"title": "4.3 Two-Step Equations", "course": "expressions"},
+      {"title": "4.4 Multi-Term Equations", "course": "expressions"},
+      {"title": "4.5 Equations from Context", "course": "expressions"},
+      {"title": "4.6 Formulae and Rearrangement", "unit": "Algebra 1 · Literal equations", "course": "formulae"}
+    ]},
+    {"title": "5. Proportion", "lessons": [
+      {"title": "5.1 Fractions, Decimals and Percentages", "unit": "Cambridge Unit 6", "course": "cambridge"},
+      {"title": "5.2 Percentage of an Amount", "unit": "Benchmark percents", "course": "benchmarks"},
+      {"title": "5.3 Percentage Increase and Decrease", "course": "percents"},
+      {"title": "5.4 Percentage Multipliers", "course": "percents"},
+      {"title": "5.5 Ratios", "unit": "Cambridge Unit 9", "course": "cambridge"},
+      {"title": "5.6 Unitary Method and Direct Proportion", "unit": "Cambridge Unit 9", "course": "cambridge"}
+    ]}
+  ],
+  "courses": {
+    "cambridge": "https://www.khanacademy.org/math/grade-7-math-cambridge",
+    "integers": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-add-and-subtract/cc-7th-add-negatives",
+    "decimals": "https://www.khanacademy.org/math/arithmetic-home/arith-decimals/add-decimals",
+    "foundations": "https://www.khanacademy.org/math/algebra-basics/basic-alg-foundations",
+    "expressions": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-variables-expressions",
+    "equations": "https://www.khanacademy.org/math/order-of-operations",
+    "formulae": "https://www.khanacademy.org/math/algebra",
+    "benchmarks": "https://www.khanacademy.org/math/get-ready-for-7th-grade",
+    "percents": "https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-fractions-decimals"
+  }
+}
